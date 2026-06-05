@@ -1,0 +1,6 @@
+{
+  "name": "Pharmacie DZ",
+  "description": "Comprehensive bilingual Algerian Pharmacy App: search drugs by brand/generic DCI, calculate official PPA prescription prices with Chifa support, and discover Saidal equivalents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
